@@ -4,6 +4,7 @@ package com.DV.HibernateDemo.Controller;
 
 
 import com.DV.HibernateDemo.Entity.Student;
+import com.DV.HibernateDemo.Service.StudentService;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
@@ -13,6 +14,7 @@ import java.util.List;
 @RestController
 @RequestMapping("/api/student")
 public class StudentController {
+
 
     StudentService studentService;
 
